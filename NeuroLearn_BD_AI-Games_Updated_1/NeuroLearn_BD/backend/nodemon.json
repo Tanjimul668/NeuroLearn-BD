@@ -1,0 +1,19 @@
+{
+  "watch": [
+    "*.js",
+    "controllers",
+    "routes",
+    "services",
+    "middleware",
+    "models",
+    "config"
+  ],
+  "ignore": [
+    "public/ai-images/**",
+    "public/uploads/**",
+    "uploads/**",
+    "*.log"
+  ],
+  "ext": "js,json,mjs",
+  "exec": "node server.js"
+}
