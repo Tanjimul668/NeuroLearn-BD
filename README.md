@@ -37,9 +37,7 @@ NeuroLearn BD is a child-friendly educational platform designed for children age
 4. Install dependencies and run the backend.
 5. Install dependencies and run the frontend.
 
-## Security
 
-Never upload `.env` files, API keys, or passwords to GitHub.
 
 ## Project Status
 
